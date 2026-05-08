@@ -1,0 +1,96 @@
+nav{
+    background: #333;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.logo{
+    color: #fff;
+    font-size: 10px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
+.nav-links a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.img{
+    object-fit: cover;
+    width: 200px;
+    height: 200px;
+}
+.yo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    border: 1px solid black; 
+    display: flex; 
+    gap: 2rem;
+    padding: 10px;
+    margin-top: 3rem;
+    width: 35vw;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+}
+.txt{
+    flex: 1;
+    height: min-content;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+.product-name{
+    color: black;
+    font: bold;
+    font-size: 30px;
+}
+.product-price{
+    color: blue;
+    font-size: 30px;
+}
+.button{
+    font-style: oblique;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+    border: 1px solid white;
+    padding: 12px;
+}
+.secon_card{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    padding: 10px;
+    width: 35vw;
+    margin-top: 1rem;
+    gap: 0.6rem;
+}
+.feature{
+    display: flex;
+    gap: 0.5rem;
+}
+.last_card{
+    margin-top: 1rem;
+    border: 2px solid blue;
+    width: 35vw;
+    padding: 10px;
+    display: flex;
+    gap: 0.6rem
+}
